@@ -1,7 +1,7 @@
 # 🔀 GridlockPulse: Predictive Event-Driven Traffic Optimization Engine
 
 ### **Flipkart Gridlock Hackathon 2.0 — Prototype Submission (Theme 2)**
-**Live Production URL:** [Insert your deployed Streamlit link here]
+**Live Production URL:** https://gridlockpulse-theme2-richieseb29.streamlit.app/
 
 ---
 
